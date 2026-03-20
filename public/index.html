@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BloomBright Flowers</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand-wrap">
+            <div class="logo">🌸</div>
+            <div>
+                <p class="eyebrow">BloomBright</p>
+                <h1 class="brand-name">Fresh Flowers Shop</h1>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#bouquet">Bouquet</a>
+            <a href="#events">Events</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div>
+            <p class="eyebrow">Brighten Every Moment</p>
+            <h2>Colorful Bouquets for every celebration</h2>
+            <p class="hero-subtext">From weddings to corporate events, we craft expressive floral designs with freshness and joy.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#shop">Shop Now</a>
+                <a class="btn btn-secondary" href="#events">View Events</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="flower-glow"></div>
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="Colorful bouquet" />
+        </div>
+    </section>
+
+    <section class="shop-dashboard" id="shop">
+        <div class="section-header">
+            <p class="eyebrow">Shop dashboard</p>
+            <h3>Shop by category</h3>
+            <p class="section-subtext">Explore our full range of floral gifts, curated bundle ideas, and celebratory treats.</p>
+        </div>
+        <div class="shop-grid">
+            <article class="shop-card">
+                <div class="card-top"><span>🌷</span><span>Flowers</span></div>
+                <h4>Fresh Flower Collections</h4>
+                <ul>
+                    <li>Roses & Peonies</li>
+                    <li>Sunflowers & Daisies</li>
+                    <li>Seasonal Best Sellers</li>
+                </ul>
+            </article>
+            <article class="shop-card">
+                <div class="card-top"><span>🎁</span><span>Gift ideas</span></div>
+                <h4>Handpicked Gift Sets</h4>
+                <ul>
+                    <li>Anniversary bundles</li>
+                    <li>Thank-you arrangements</li>
+                    <li>Corporate gifting</li>
+                </ul>
+            </article>
+            <article class="shop-card">
+                <div class="card-top"><span>🧸</span><span>Teddy & treats</span></div>
+                <h4>Teddy Bears + Chocolates</h4>
+                <ul>
+                    <li>Plush teddy bears</li>
+                    <li>Premium chocolates</li>
+                    <li>Romantic combo bundles</li>
+                </ul>
+            </article>
+        </div>
+        <div class="section-header" style="margin-top:12px;"><h3>Live Shop Products from Admin</h3></div>
+        <div id="shop-products" class="shop-grid"></div>
+    </section>
+
+    <section class="bouquet-dashboard" id="bouquet">
+        <div class="section-header">
+            <p class="eyebrow">Bouquet Dashboard</p>
+            <h3>Heartwarming Bouquets Available Now</h3>
+            <p class="section-subtext">Each design is handcrafted to capture the heart with fresh blooms, soft textures, and vibrant color.</p>
+        </div>
+        <div class="bouquet-grid">
+            <article class="bouquet-card">
+                <img src="https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?auto=format&fit=crop&w=700&q=80" alt="Romantic rose bouquet">
+                <div class="bouquet-content">
+                    <h4>Romantic Rose Glow</h4>
+                    <p>Perfect for anniversaries and first dates—red roses, blush peonies, and sparkling eucalyptus.</p>
+                </div>
+            </article>
+            <article class="bouquet-card">
+                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="Bright mixed bouquet">
+                <div class="bouquet-content">
+                    <h4>Sunshine Happiness</h4>
+                    <p>Bright sunflowers, yellow tulips, and cheerful greenery to lift anyone’s day.</p>
+                </div>
+            </article>
+            <article class="bouquet-card">
+                <img src="https://images.unsplash.com/photo-1512187849-7033f3f1f4d6?auto=format&fit=crop&w=700&q=80" alt="Luxury white bouquet">
+                <div class="bouquet-content">
+                    <h4>Pure Elegance</h4>
+                    <p>Classic whites and creams with lilies and roses for weddings and premium gifts.</p>
+                </div>
+            </article>
+            <article class="bouquet-card">
+                <img src="https://images.unsplash.com/photo-1516030092546-6e9eb18aa4a6?auto=format&fit=crop&w=700&q=80" alt="Pink spring bouquet">
+                <div class="bouquet-content">
+                    <h4>Blushing Spring</h4>
+                    <p>Soft pink buds, ranunculus, and delicate filler flowers designed to charm and inspire.</p>
+                </div>
+            </article>
+        </div>
+        <div class="section-header" style="margin-top:12px;"><h3>Live Bouquet Products from Admin</h3></div>
+        <div id="bouquet-products" class="bouquet-grid"></div>
+    </section>
+
+    <section class="events-dashboard" id="events">
+        <div class="events-top">
+            <div>
+                <p class="eyebrow">Events booking</p>
+                <h3>Book early for special moments</h3>
+                <p class="section-subtext">Reserve your flowers for Valentine’s Day, Mother’s Day, Father’s Day, or any occasion. Place your order now to guarantee timely delivery.</p>
+                <ul class="event-list">
+                    <li>❤️ Valentine’s Day romance</li>
+                    <li>🌷 Mother’s Day gratitude</li>
+                    <li>👔 Father’s Day appreciation</li>
+                    <li>🎉 Birthdays, anniversaries, and celebrations</li>
+                </ul>
+            </div>
+            <form class="event-form">
+                <h4>Book your order</h4>
+                <label>Name <input type="text" name="name" placeholder="Your full name"></label>
+                <label>Number <input type="tel" name="number" placeholder="Phone number"></label>
+                <label>Address <input type="text" name="address" placeholder="Delivery address"></label>
+                <label>What do you want to order <textarea name="order" rows="3" placeholder="Flower arrangement, gift combo..."></textarea></label>
+                <label>Mode of payment
+                    <select name="payment">
+                        <option>Cash on delivery</option>
+                        <option>Card payment</option>
+                        <option>Mobile payment</option>
+                    </select>
+                </label>
+                <button type="submit" class="btn btn-primary">Submit Booking</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="info-grid" id="about">
+        <div>
+            <h3>About Us</h3>
+            <p>Yvette Flowershop is your trusted local florist in Apalit, Pampanga. We create fresh, colorful bouquets and curated gift combos for every special moment.</p>
+            <p>From romantic arrangements to celebratory event flowers, we deliver quality, care, and heartfelt style in every order.</p>
+        </div>
+        <div>
+            <h3>Contact Us</h3>
+            <p>Address: Brgy. San Roque, Apalit, Pampanga</p>
+            <p>Phone: 0994-123-4567</p>
+            <p>Email: yvette@flowershop.com</p>
+        </div>
+    </section>
+
+    <footer class="site-footer" id="contact">
+        <p>© 2026 BloomBright Flowers • Bright floral arrangements delivered daily.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

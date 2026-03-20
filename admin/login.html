@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="login-wrapper">
+        <div class="login-card">
+            <div class="logo">🌸 Flower Shop</div>
+            <h1>Admin Sign In</h1>
+            <p class="subtitle">Secure access to your dashboard</p>
+            <form id="loginForm">
+                <div class="field-row"><label for="username">Username</label><input id="username" autocomplete="username" placeholder="admin"></div>
+                <div class="field-row"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" placeholder="••••••••"></div>
+                <div id="error" class="error-message" aria-live="polite"></div>
+                <button type="submit" class="primary-btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const loginForm = document.getElementById('loginForm');
+        const usernameEl = document.getElementById('username');
+        const passwordEl = document.getElementById('password');
+        const errorEl = document.getElementById('error');
+
+        const getApiBase = () => {
+            if (window.location.protocol === 'file:') {
+                return 'http://localhost:3000';
+            }
+            const port = window.location.port || '3000';
+            return `${window.location.protocol}//${window.location.hostname}:${port}`;
+        };
+
+        loginForm.addEventListener('submit', function (event) {
+            event.preventDefault();
+            errorEl.textContent = '';
+            const username = usernameEl.value.trim();
+            const password = passwordEl.value;
+
+            if (!username || !password) {
+                errorEl.textContent = 'Please enter your username and password.';
+                return;
+            }
+
+            const apiUrl = `${getApiBase()}/login`;
+            fetch(apiUrl, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ username, password })
+            })
+            .then(res => {
+                if (!res.ok) throw new Error('Network error');
+                return res.json();
+            })
+            .then(data => {
+                if (data.success) {
+                    window.location.href = 'dashboard.html';
+                } else {
+                    errorEl.textContent = 'Invalid credentials. Please try again.';
+                }
+            })
+            .catch((err) => {
+                console.error('Login error', err);
+                errorEl.textContent = 'Connection failed. Start your Node server and open http://localhost:3000/admin/login.html.';
+            });
+        });
+    </script>
+</body>
+</html>

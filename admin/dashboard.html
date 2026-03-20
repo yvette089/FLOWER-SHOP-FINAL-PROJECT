@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<h1>Admin Dashboard</h1>
+
+<h3>Add Product</h3>
+<input id="title" placeholder="Product title"><br>
+<textarea id="content" placeholder="Short description"></textarea><br>
+<select id="category">
+    <option value="flowers">Flowers</option>
+    <option value="gift">Gift ideas</option>
+    <option value="teddy">Teddy & treats</option>
+    <option value="bouquet">Bouquet</option>
+</select><br>
+<input id="price" type="number" step="0.01" placeholder="Price (PHP)"><br>
+<input type="file" id="image"><br>
+<button onclick="addPost()">Add Product</button>
+
+<h3>Products</h3>
+<div id="list"></div>
+
+<script src="admin.js"></script>
+</body>
+</html>
